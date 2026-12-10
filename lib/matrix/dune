@@ -1,0 +1,3 @@
+(library
+ (name fibonacci_matrix)
+ (libraries fibonacci_core zarith))

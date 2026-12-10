@@ -1,0 +1,3 @@
+(library
+ (name fibonacci_format)
+ (libraries zarith))

@@ -1,0 +1,4 @@
+(test
+ (name test_fibonacci)
+ (package fibonacci)
+ (libraries fibonacci_core fibonacci_matrix fibonacci_format zarith))

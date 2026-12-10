@@ -1,0 +1,9 @@
+(executable
+ (name main)
+ (public_name fibonacci)
+ (libraries fibonacci_core fibonacci_format mtime.clock.os zarith))
+
+(executable
+ (name matrix_main)
+ (public_name fibonacci-matrix)
+ (libraries fibonacci_core fibonacci_matrix fibonacci_format mtime.clock.os zarith))
